@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+/dist
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.log
+excel_data.json
+*.xlsx
+*.csv
+*.zip
+*.bat
+
+# Database and backups
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+/backend/data/
+/backend/database/
+/backend/data/backups/
+
+# Logs and temp
+/backend/*.log
+/backend/data/*.log

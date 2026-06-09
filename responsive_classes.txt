@@ -1,0 +1,48 @@
+// Responsive Fixes Batch Script
+// Quick reference for classes to update across Regular and VIP terminals
+
+// HEADER SECTION (lines ~428-458)
+container: "px-3 sm:px-4 md:px-6 py-4 md:py-8"
+header_card: "rounded-xl md:rounded-2xl p-3 sm:p-4 md:p-6 mb-4 md:mb-8"
+header_flex: "flex flex-col md:flex-row items-start md:items-center justify-between gap-3 md:gap-0"
+h1_title: "text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold flex items-center"
+icon_title: "mr-2 md:mr-3 text-base md:text-xl"
+welcome_text: "text-sm md:text-base mt-1 md:mt-2"
+button_wrap: "flex items-center gap-2 sm:gap-3 md:gap-4 w-full md:w-auto justify-between md:justify-end"
+daily_sheet_btn: "px-3 py-2 md:px-4 text-sm md:text-base"
+time_label: "text-xs md:text-sm"
+time_value: "text-sm md:text-lg"
+
+// TABLE STRIP (lines ~461-499)
+table_card: "rounded-xl md:rounded-2xl p-2 sm:p-3 md:p-4 mb-4 md:mb-8"
+table_flex: "flex items-center gap-2 md:gap-4"
+add_btn_wrap: "p-1.5 md:p-2"
+add_btn: "w-8 h-8 md:w-10 md:h-10"
+table_scroll: "gap-2 md:gap-3 -mx-2 px-2"
+table_card_item: "min-w-[90px] sm:min-w-[100px] md:min-w-[120px] p-3 md:p-4 rounded-lg md:rounded-xl"
+
+// MAIN GRID (line ~501)
+main_grid: "gap-4 md:gap-6 lg:gap-8"
+menu_section: "space-y-4 md:space-y-6"
+menu_card: "rounded-xl md:rounded-2xl p-3 sm:p-4 md:p-6"
+
+// SEARCH (lines ~506-515)  
+search_wrap: "mb-4 md:mb-6"
+search_icon: "left-3 md:left-4 text-sm md:text-base"
+search_input: "pl-10 md:pl-12 pr-3 md:pr-4 py-2.5 md:py-3 text-sm md:text-base"
+
+// ITEMS GRID (lines ~518-553)
+items_grid: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 max-h-[500px] md:max-h-[700px]"
+item_card: "rounded-lg md:rounded-xl p-3 md:p-4 active:bg-gray-100"
+item_flex: "gap-2 md:gap-3 flex-1"
+item_icon: "text-lg md:text-2xl mt-0.5 md:mt-1"
+item_content: "flex-1 min-w-0"
+item_title: "text-sm md:text-base truncate"
+item_category: "mt-0.5 md:mt-1 truncate"
+price_wrap: "ml-2"
+price_text: "text-base md:text-lg whitespace-nowrap"
+add_item_btn: "w-7 h-7 md:w-8 md:h-8 mt-1.5 md:mt-2"
+add_icon: "text-xs md:text-sm"
+
+// ORDER SIDEBAR (line ~558)
+order_section: "space-y-4 md:space-y-6"

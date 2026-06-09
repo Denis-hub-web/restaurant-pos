@@ -1,0 +1,47 @@
+[
+  {
+    "id": "w1",
+    "name": "Sarah Johnson",
+    "avatar": "faUserCircle",
+    "isActive": true,
+    "totalSales": 2847.50,
+    "ordersCount": 45,
+    "rating": 4.8,
+    "role": "waiter",
+    "email": "sarah@restaurant.com",
+    "password": "waiter123",
+    "phone": "+255 123 456 789",
+    "hireDate": "2024-01-15",
+    "shift": "morning"
+  },
+  {
+    "id": "w2",
+    "name": "Michael Chen",
+    "avatar": "faUserGraduate",
+    "isActive": true,
+    "totalSales": 3120.75,
+    "ordersCount": 52,
+    "rating": 4.9,
+    "role": "waiter",
+    "email": "michael@restaurant.com",
+    "password": "waiter123",
+    "phone": "+255 987 654 321",
+    "hireDate": "2024-02-01",
+    "shift": "evening"
+  },
+  {
+    "id": "admin1",
+    "name": "Admin User",
+    "avatar": "faUserShield",
+    "isActive": true,
+    "totalSales": 0,
+    "ordersCount": 0,
+    "rating": 5.0,
+    "role": "admin",
+    "email": "admin@restaurant.com",
+    "password": "admin123",
+    "phone": "+255 111 222 333",
+    "hireDate": "2024-01-01",
+    "shift": "full-time"
+  }
+]

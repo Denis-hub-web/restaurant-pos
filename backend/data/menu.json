@@ -1,0 +1,702 @@
+[
+  {
+    "id": 222,
+    "name": "ANDAZI",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Freshly fried andazi",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 450,
+    "name": "Bagia 2",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Spiced bagia bites",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 225,
+    "name": "CHAPATI",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Soft wheat chapati",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 226,
+    "name": "DONATI",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Sweet donut",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 266,
+    "name": "EGG CHOP",
+    "price": 1000,
+    "category": "Snacks & Bites",
+    "description": "Boiled egg in potato/dough",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 445,
+    "name": "egg chop nusu",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Half egg chop portion",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 227,
+    "name": "HALF CAKE",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Half cake snack",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 232,
+    "name": "KACHORI",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Fried potato snack",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 235,
+    "name": "KATRESS",
+    "price": 500,
+    "category": "Snacks & Bites",
+    "description": "Traditional katress",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 556,
+    "name": "BEEF MISHIKAKI",
+    "price": 1500,
+    "category": "Meat & Poultry",
+    "description": "Grilled beef skewers",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 519,
+    "name": "BIRIAN KUKU (BROILER)",
+    "price": 8000,
+    "category": "Meat & Poultry",
+    "description": "Special chicken biriani",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 509,
+    "name": "FIRIGISI",
+    "price": 1000,
+    "category": "Meat & Poultry",
+    "description": "Chicken gizzards",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 399,
+    "name": "FIRIGISI ROAST",
+    "price": 6000,
+    "category": "Meat & Poultry",
+    "description": "Roasted chicken gizzards",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 409,
+    "name": "MBUZI CHANGAMOTO",
+    "price": 10000,
+    "category": "Meat & Poultry",
+    "description": "Special mbuzi prep",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 25
+  },
+  {
+    "id": 410,
+    "name": "MBUZI CHOMA",
+    "price": 8000,
+    "category": "Meat & Poultry",
+    "description": "Grilled goat meat",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 30
+  },
+  {
+    "id": 459,
+    "name": "Mbuzi FOIL",
+    "price": 9000,
+    "category": "Meat & Poultry",
+    "description": "Foil wrapped goat meat",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 35
+  },
+  {
+    "id": 403,
+    "name": "MBUZI FRIED DRY",
+    "price": 7000,
+    "category": "Meat & Poultry",
+    "description": "Dry fried goat meat",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 413,
+    "name": "MBUZI MAKANGE",
+    "price": 10000,
+    "category": "Meat & Poultry",
+    "description": "Spiced goat meat makange",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 25
+  },
+  {
+    "id": 439,
+    "name": "NYAMA NG'OMBE MAKANGE",
+    "price": 7000,
+    "category": "Meat & Poultry",
+    "description": "Beef makange",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 440,
+    "name": "NYAMA NG'OMBE PANDE",
+    "price": 5000,
+    "category": "Meat & Poultry",
+    "description": "Beef portions",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 435,
+    "name": "KUKU CHANGAMOTO",
+    "price": 8500,
+    "category": "Meat & Poultry",
+    "description": "Special chicken prep",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 416,
+    "name": "KUKU CHOMA",
+    "price": 6500,
+    "category": "Meat & Poultry",
+    "description": "Grilled chicken",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 25
+  },
+  {
+    "id": 417,
+    "name": "KUKU FOIL",
+    "price": 8000,
+    "category": "Meat & Poultry",
+    "description": "Foil wrapped chicken",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 30
+  },
+  {
+    "id": 604,
+    "name": "KUKU KIENYEJI CHANGAMOTO",
+    "price": 9000,
+    "category": "Meat & Poultry",
+    "description": "Local chicken special",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 30
+  },
+  {
+    "id": 418,
+    "name": "KUKU MAKANGE",
+    "price": 8500,
+    "category": "Meat & Poultry",
+    "description": "Chicken makange",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 431,
+    "name": "KUKU MCHEMSHO KIENYEJI",
+    "price": 9000,
+    "category": "Meat & Poultry",
+    "description": "Boiled local chicken",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 35
+  },
+  {
+    "id": 567,
+    "name": "MAINI ROAST",
+    "price": 3000,
+    "category": "Meat & Poultry",
+    "description": "Roasted liver",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 293,
+    "name": "SAMAKI KIPANDE(SANGARA)",
+    "price": 3000,
+    "category": "Fish",
+    "description": "Tilapia/Sargara piece",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 544,
+    "name": "BEEF SUPU",
+    "price": 3000,
+    "category": "Soups & Mchemsho",
+    "description": "Beef soup",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 550,
+    "name": "MBUZI SUPU",
+    "price": 4000,
+    "category": "Soups & Mchemsho",
+    "description": "Goat meat soup",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 560,
+    "name": "MCHEMSHO KUKU",
+    "price": 9000,
+    "category": "Soups & Mchemsho",
+    "description": "Boiled chicken meal",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 25
+  },
+  {
+    "id": 562,
+    "name": "MCHEMSHO NYAMA",
+    "price": 7000,
+    "category": "Soups & Mchemsho",
+    "description": "Boiled beef meal",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 25
+  },
+  {
+    "id": 563,
+    "name": "MCHEMSHO SAMAKI",
+    "price": 10000,
+    "category": "Soups & Mchemsho",
+    "description": "Boiled fish meal",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 30
+  },
+  {
+    "id": 552,
+    "name": "MTORI",
+    "price": 2000,
+    "category": "Soups & Mchemsho",
+    "description": "Traditional banana and meat soup",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 547,
+    "name": "KONGORO SUPU",
+    "price": 2000,
+    "category": "Soups & Mchemsho",
+    "description": "Traditional hoof soup",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 531,
+    "name": "CHIPS KAVU",
+    "price": 2000,
+    "category": "Chips",
+    "description": "Plain chips",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 532,
+    "name": "CHIPS MASALAVURUGA",
+    "price": 3000,
+    "category": "Chips",
+    "description": "Mixed masala chips",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 530,
+    "name": "CHIPS MAYAI",
+    "price": 3000,
+    "category": "Chips",
+    "description": "Chips with egg omelette",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 525,
+    "name": "CHIPS VIUNGO",
+    "price": 4000,
+    "category": "Chips",
+    "description": "Chips with spices",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 12
+  },
+  {
+    "id": 527,
+    "name": "CHIPS VURUGA KUKU",
+    "price": 10000,
+    "category": "Chips",
+    "description": "Chips mixed with chicken",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 274,
+    "name": "MBOGA PLAIN",
+    "price": 1000,
+    "category": "Traditional & Sides",
+    "description": "Plain vegetables",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 508,
+    "name": "NDIZI BUKOBA",
+    "price": 500,
+    "category": "Traditional & Sides",
+    "description": "Bukoba bananas",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 265,
+    "name": "NDIZI CHOMA",
+    "price": 500,
+    "category": "Traditional & Sides",
+    "description": "Roasted bananas",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 240,
+    "name": "NDIZI KUKAANGA",
+    "price": 500,
+    "category": "Traditional & Sides",
+    "description": "Fried bananas",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 534,
+    "name": "NDIZI MBIVU",
+    "price": 300,
+    "category": "Traditional & Sides",
+    "description": "Ripe bananas",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 2
+  },
+  {
+    "id": 290,
+    "name": "NDIZI MCHEMSHO",
+    "price": 500,
+    "category": "Traditional & Sides",
+    "description": "Boiled bananas",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 275,
+    "name": "NDIZI NYAMA",
+    "price": 4000,
+    "category": "Traditional & Sides",
+    "description": "Bananas with meat",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 299,
+    "name": "PILAU NDIZI",
+    "price": 5000,
+    "category": "Traditional & Sides",
+    "description": "Spiced rice with bananas",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 284,
+    "name": "PILAU NG'OMBE",
+    "price": 4000,
+    "category": "Traditional & Sides",
+    "description": "Beef pilau",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 269,
+    "name": "PILAU PLAIN",
+    "price": 3000,
+    "category": "Traditional & Sides",
+    "description": "Plain pilau rice",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 533,
+    "name": "VIUNGO",
+    "price": 2000,
+    "category": "Traditional & Sides",
+    "description": "Mixed spices/sides",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 558,
+    "name": "WALI FIRIGISI",
+    "price": 5000,
+    "category": "Traditional & Sides",
+    "description": "Rice with chicken gizzards",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 569,
+    "name": "WALI MAINI",
+    "price": 4000,
+    "category": "Traditional & Sides",
+    "description": "Rice with liver",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 206,
+    "name": "WALI MBOGA",
+    "price": 2000,
+    "category": "Traditional & Sides",
+    "description": "Rice with vegetables",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 294,
+    "name": "WALI NDIZI NYAMA",
+    "price": 5000,
+    "category": "Traditional & Sides",
+    "description": "Rice with bananas and meat",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 507,
+    "name": "WALI NDIZI PILAU MIX",
+    "price": 7000,
+    "category": "Traditional & Sides",
+    "description": "Special mixed rice meal",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 20
+  },
+  {
+    "id": 280,
+    "name": "WALI NYAMA",
+    "price": 3000,
+    "category": "Traditional & Sides",
+    "description": "Rice with beef",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 291,
+    "name": "WALI SAMAKI",
+    "price": 5000,
+    "category": "Traditional & Sides",
+    "description": "Rice with fish",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 15
+  },
+  {
+    "id": 466,
+    "name": "Maharage",
+    "price": 1000,
+    "category": "Traditional & Sides",
+    "description": "Beans side dish",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 564,
+    "name": "MAPUPU",
+    "price": 3000,
+    "category": "Traditional & Sides",
+    "description": "Traditional mapupu",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 426,
+    "name": "MAYAI FRIED",
+    "price": 500,
+    "category": "Eggs",
+    "description": "Fried eggs",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 238,
+    "name": "MAYAI YA KUKAANGA",
+    "price": 500,
+    "category": "Eggs",
+    "description": "Cooked eggs",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 406,
+    "name": "ASAS MAZIWA",
+    "price": 2000,
+    "category": "Drinks & Dairy",
+    "description": "Asas milk",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 2
+  },
+  {
+    "id": 243,
+    "name": "BLACK TEA MASALA",
+    "price": 500,
+    "category": "Drinks & Dairy",
+    "description": "Spiced black tea",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 513,
+    "name": "FRESH JUICE",
+    "price": 2000,
+    "category": "Drinks & Dairy",
+    "description": "Freshly squeezed juice",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 515,
+    "name": "FRUIT(MATUNDA MIX)",
+    "price": 2000,
+    "category": "Drinks & Dairy",
+    "description": "Mixed fruit platter",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 10
+  },
+  {
+    "id": 244,
+    "name": "MAZIWA FRESH(HOT MILK)",
+    "price": 1000,
+    "category": "Drinks & Dairy",
+    "description": "Hot fresh milk",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 5
+  },
+  {
+    "id": 516,
+    "name": "MAZIWA MTINDI",
+    "price": 2000,
+    "category": "Drinks & Dairy",
+    "description": "Cultured milk",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 2
+  },
+  {
+    "id": 455,
+    "name": "PARACHICHI KIPANDE NUSU",
+    "price": 1000,
+    "category": "Fruit & Vegetable",
+    "description": "Half avocado portion",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 2
+  },
+  {
+    "id": 472,
+    "name": "PARACHICHI PLAIN",
+    "price": 2000,
+    "category": "Fruit & Vegetable",
+    "description": "Plain avocado",
+    "isAvailable": true,
+    "popularity": 0,
+    "preparationTime": 2
+  }
+]

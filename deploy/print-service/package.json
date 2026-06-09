@@ -1,0 +1,16 @@
+{
+  "name": "restaurant-pos-print-service",
+  "version": "1.0.0",
+  "description": "Print service for Restaurant POS system",
+  "main": "print-service.js",
+  "scripts": {
+    "start": "node print-service.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "keywords": ["pos", "restaurant", "printer", "receipt"],
+  "author": "Restaurant POS System",
+  "license": "MIT"
+}

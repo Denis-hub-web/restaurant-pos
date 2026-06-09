@@ -1,0 +1,11 @@
+const Database = require('better-sqlite3');
+const path = require('path');
+const dbPath = path.join(__dirname, 'data/pos.db');
+const db = new Database(dbPath);
+const items = db.prepare("SELECT * FROM regular_items WHERE name LIKE '%Drosstody Hof White%'").all();
+console.log('Regular Items:');
+console.log(JSON.stringify(items, null, 2));
+const vip_items = db.prepare("SELECT * FROM vip_items WHERE name LIKE '%Drosstody Hof White%'").all();
+console.log('VIP Items:');
+console.log(JSON.stringify(vip_items, null, 2));
+db.close();
