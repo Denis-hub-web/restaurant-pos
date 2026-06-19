@@ -57,20 +57,21 @@ const CashierLayout: React.FC = () => {
     const cashierName = localStorage.getItem('cashier_name') || 'Cashier';
 
     const menuItems: Array<{ path: string; icon: any; label: string; color: string; onClick?: () => void }> = [
-       /* { path: '/cashier/dashboard', icon: faHome, label: 'Dashboard', color: 'teal' },
-        */{ path: '/cashier/daily-sheet', icon: faClipboardList, label: 'Daily Sheet', color: 'cyan' },
-       /* {
+        { path: '/cashier/dashboard', icon: faHome, label: 'Dashboard', color: 'teal' },
+        { path: '/cashier/daily-sheet', icon: faClipboardList, label: 'Daily Sheet', color: 'cyan' },
+       {
             path: '/cashier/custom-stock-summary',
             icon: faChartLine,
             label: 'Custom Stock Summary',
             color: 'green',
             onClick: () => navigate('/cashier/custom-stock-summary')
         },
-        /*{ path: '/cashier/stock', icon: faMoneyBillWave, label: 'Stock Summary', color: 'orange' },
-       /* { path: '/cashier/reconciliation', icon: faChartLine, label: 'Reconciliation', color: 'cyan' },
-        /*{ path: '/cashier/inventory', icon: faBoxes, label: 'Inventory', color: 'green' },
-        /*{ path: '/cashier/store', icon: faStore, label: 'Store', color: 'orange' },
-        /*{ path: '/cashier/staff', icon: faUsers, label: 'Staff', color: 'teal' } */
+        { path: '/cashier/stock', icon: faMoneyBillWave, label: 'Stock Summary', color: 'orange' },
+        { path: '/cashier/reconciliation', icon: faChartLine, label: 'Reconciliation', color: 'cyan' },
+        { path: '/cashier/analytics', icon: faChartLine, label: 'Product Analytics', color: 'purple' },
+        { path: '/cashier/inventory', icon: faBoxes, label: 'Inventory', color: 'green' },
+        { path: '/cashier/store', icon: faStore, label: 'Store', color: 'orange' },
+        { path: '/cashier/staff', icon: faUsers, label: 'Staff', color: 'teal' } 
     ];
 
     const isActive = (path: string) => location.pathname === path;

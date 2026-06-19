@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faLock, faCheckCircle, faExclamationCircle } from '@fortawesome/free-solid-svg-icons';
 import { API_ENDPOINTS } from '../../config/api';
+import MockCredentialsPanel from '../../mock/MockCredentialsPanel';
 
 const CashierLogin: React.FC = () => {
     const [passcode, setPasscode] = useState('');
@@ -167,6 +168,8 @@ const CashierLogin: React.FC = () => {
                 <div className="mt-6 text-center text-sm text-gray-600">
                     <p>🔒 Secure cashier access</p>
                 </div>
+
+                <MockCredentialsPanel variant="light" compact />
             </div>
         </div>
     );

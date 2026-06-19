@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faLock, faUser } from '@fortawesome/free-solid-svg-icons';
 import { API_ENDPOINTS } from '../../config/api';
+import MockCredentialsPanel from '../../mock/MockCredentialsPanel';
 
 const AdminLogin: React.FC = () => {
     const [passcode, setPasscode] = useState('');
@@ -142,6 +143,8 @@ const AdminLogin: React.FC = () => {
                         Triple Nine Restaurant POS System
                     </p>
                 </div>
+
+                <MockCredentialsPanel variant="light" compact />
             </div>
         </div>
     );

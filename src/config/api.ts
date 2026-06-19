@@ -1,6 +1,9 @@
 // API Configuration Utility
 // Centralized API URL management with auto-detection for network devices
 
+/** When true, all API calls are handled by the in-browser mock layer (no backend). */
+export const MOCK_MODE = process.env.REACT_APP_USE_REAL_API !== 'true';
+
 export const getApiUrl = (): string => {
     // Priority 1: Environment variable (for production/custom setup)
     if (process.env.REACT_APP_API_URL) {
@@ -119,4 +122,5 @@ export default {
     BASE_URL: API_BASE_URL,
     ENDPOINTS: API_ENDPOINTS,
     checkHealth: checkApiHealth,
+    MOCK_MODE,
 };

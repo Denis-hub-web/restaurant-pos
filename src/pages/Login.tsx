@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { detectTerminalRole } from '../utils/terminalDetector';
 import { Waiter } from '../services/dataService';
 import { API_ENDPOINTS } from '../config/api';
+import MockCredentialsPanel from '../mock/MockCredentialsPanel';
 import Lock from './Lock';
 
 interface LoginProps {
@@ -30,15 +31,15 @@ const Login: React.FC<LoginProps> = ({ onLogin }) => {
             .catch(() => {});
     }, []);
 
-    // Show lock page immediately if system is locked
-    if (systemLocked) return <Lock />;
-
     useEffect(() => {
         if (logoClickCount > 0) {
             const timer = setTimeout(() => setLogoClickCount(0), 3000);
             return () => clearTimeout(timer);
         }
     }, [logoClickCount]);
+
+    // Show lock page immediately if system is locked
+    if (systemLocked) return <Lock />;
 
     const handleLogoClick = () => {
         const newCount = logoClickCount + 1;
@@ -259,6 +260,10 @@ const Login: React.FC<LoginProps> = ({ onLogin }) => {
                     {/* Footer */}
                     <div className="mt-8 sm:mt-10 lg:mt-12 text-white text-opacity-70 text-xs sm:text-sm">
                         <p>© 2026 Triple Nine Vibe Lounge</p>
+                    </div>
+
+                    <div className="max-w-xl mx-auto">
+                        <MockCredentialsPanel variant="dark" />
                     </div>
                 </div>
             </div>

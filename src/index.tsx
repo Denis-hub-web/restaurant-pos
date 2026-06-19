@@ -4,7 +4,9 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import './index.css';
 import App from './App';
 import Lock from './pages/Lock';
-import { API_ENDPOINTS } from './config/api';
+import { API_ENDPOINTS, MOCK_MODE } from './config/api';
+import { installMockApi } from './mock';
+import MockModeBanner from './mock/MockModeBanner';
 import AdminLogin from './pages/admin/AdminLogin';
 import AdminLayout from './pages/admin/AdminLayout';
 import AdminDashboard from './pages/admin/AdminDashboard';
@@ -19,7 +21,13 @@ import CashierInventory from './pages/cashier/CashierInventory';
 import CashierStaffManagement from './pages/cashier/CashierStaffManagement';
 import CashierStockSummary from './pages/cashier/CashierStockSummary';
 import CashierStockReconciliation from './pages/cashier/CashierStockReconciliation';
+import ProductSalesAnalytics from './pages/analytics/ProductSalesAnalytics';
+import DemoExperience from './pages/demo/DemoExperience';
 import reportWebVitals from './reportWebVitals';
+
+if (MOCK_MODE) {
+  installMockApi();
+}
 
 const SystemLockGate: React.FC<React.PropsWithChildren> = ({ children }) => {
   const [isLocked, setIsLocked] = React.useState(false);
@@ -86,6 +94,7 @@ root.render(
         <Routes>
           {/* Main POS Application */}
           <Route path="/" element={<App />} />
+          <Route path="/demo/*" element={<DemoExperience />} />
 
           {/* Admin Routes - Store & Stock Summary Only */}
           <Route path="/xyz-portal/login" element={<AdminLogin />} />
@@ -94,6 +103,7 @@ root.render(
             <Route path="dashboard" element={<AdminDashboard />} />
             <Route path="store" element={<StoreManagement />} />
             <Route path="stock" element={<GlobalStock />} />
+            <Route path="analytics" element={<ProductSalesAnalytics apiBase={API_ENDPOINTS.admin} title="Product Sales Analytics" subtitle="Admin view — sales trends across all terminals" />} />
           </Route>
 
           {/* Cashier Routes */}
@@ -109,8 +119,10 @@ root.render(
             <Route path="store" element={<StoreManagement />} />
             <Route path="collections" element={<Navigate to="/cashier/daily-sheet" replace />} />
             <Route path="staff" element={<CashierStaffManagement />} />
+            <Route path="analytics" element={<ProductSalesAnalytics />} />
           </Route>
         </Routes>
+        <MockModeBanner />
       </SystemLockGate>
     </BrowserRouter>
   </React.StrictMode>

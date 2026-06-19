@@ -462,7 +462,7 @@ const CashierStockSummary: React.FC = () => {
     };
 
     const handleResetDrinkPrices = async () => {
-        if (!confirm('Set purchase price to 0 for all drinks (BEVERAGES, SOFT DRINKS, JUICES, WATER, ENERGY DRINKS, BEER, SPIRITS, WINE, COCKTAILS, DRINKS)?')) return;
+        if (!window.confirm('Set purchase price to 0 for all drinks (BEVERAGES, SOFT DRINKS, JUICES, WATER, ENERGY DRINKS, BEER, SPIRITS, WINE, COCKTAILS, DRINKS)?')) return;
         setResettingPrices(true);
         try {
             const r = await fetch(API_ENDPOINTS.cashier + '/stock/reset-drink-prices', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
@@ -482,7 +482,7 @@ const CashierStockSummary: React.FC = () => {
     };
 
     const handleResetTerminalStock = async () => {
-        if (!confirm('Reset all opening stock to 0? This will clear the opening stock values and start fresh. This action cannot be undone!')) return;
+        if (!window.confirm('Reset all opening stock to 0? This will clear the opening stock values and start fresh. This action cannot be undone!')) return;
         setResettingStock(true);
         try {
             const r = await fetch(API_ENDPOINTS.cashier + '/stock/reset-opening-stock', { method: 'POST', headers: { 'Content-Type': 'application/json' } });

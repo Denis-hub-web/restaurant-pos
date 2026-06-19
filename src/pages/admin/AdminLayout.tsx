@@ -46,6 +46,7 @@ const AdminLayout: React.FC = () => {
 
     const menuItems = [
         { path: '/xyz-portal/dashboard', icon: faChartLine, label: 'Dashboard', color: 'emerald' },
+        { path: '/xyz-portal/analytics', icon: faChartLine, label: 'Product Analytics', color: 'purple' },
         { path: '/xyz-portal/store', icon: faStore, label: 'Store', color: 'blue' },
         { path: '/xyz-portal/stock', icon: faClipboardList, label: 'Stock Summary', color: 'indigo' }
     ];

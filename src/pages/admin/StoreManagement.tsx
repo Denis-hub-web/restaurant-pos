@@ -200,7 +200,7 @@ const StoreManagement: React.FC = () => {
     };
 
     const handleResetDrinkPrices = async () => {
-        if (!confirm('Set purchase price to 0 for all drinks (BEVERAGES, SOFT DRINKS, JUICES, WATER, ENERGY DRINKS, BEER, SPIRITS, WINE, COCKTAILS, DRINKS)?')) return;
+        if (!window.confirm('Set purchase price to 0 for all drinks (BEVERAGES, SOFT DRINKS, JUICES, WATER, ENERGY DRINKS, BEER, SPIRITS, WINE, COCKTAILS, DRINKS)?')) return;
         setResettingPrices(true);
         try {
             const r = await fetch(API_ENDPOINTS.cashier + '/reset-drink-prices', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
